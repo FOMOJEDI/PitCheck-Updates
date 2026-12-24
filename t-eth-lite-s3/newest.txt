@@ -1,0 +1,10 @@
+PitCheck update 2
+t-eth-lite-s3
+1.15.1
+PitCheck-1.15.1.bin
+2872320
+a7aa2505efbd106dc9998daca3e82ad2655e0df925dc3fcdc13a0eab84084e90
+lock 1 e9042230cd0bf9ace7c4e6952df765ca
+The first locked update: only a PitCheck can open it
+Nothing else has changed since 1.15.0
+sig MEQCIDLdZzmgDhj3URXnokckk+GJwl6qu6xFBfOZbgedPFYdAiBmlIPfwwIMWOPnEpKXTh5ifZGGOE+moJ7w814XWgurYQ==
