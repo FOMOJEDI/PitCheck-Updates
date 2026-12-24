@@ -1,10 +1,10 @@
 PitCheck update 2
 t-eth-lite-s3
-1.16.0
-PitCheck-1.16.0.bin
-2881696
-209d59c0abdac4a198e02b5d0f3e2946962c469f3f29e4921f0181ca61746bca
-lock 1 25826b6fe4043747bfdf320e5817488b
-Saved passwords are locked in PitCheck's memory, and old copies are wiped
-Settings shows saved switch and camera passwords as dots, so nobody can read them. Leave the dots to keep a password, or type a new one over them
-sig MEQCIAyXom/VN9wu2vRxPhQVOGC9eK2JKOvzc326O6rD/P41AiBg5UcnMm8gZ9401mcuBOOwPkuu2UhJNYHQ/4mu67Ddaw==
+1.16.1
+PitCheck-1.16.1.bin
+2882016
+aeba6b6b1682eef9b3f5edf04d72b68f14ba1304073d15919af8b737368ca9d5
+lock 1 a73ba951b387926607545388e0b66b7b
+System info says whether the chip is locked: off, on trial, or on (Advanced).
+Nothing else has changed.
+sig MEQCIDWpjJT2HohezV5tyX0QG4poKPAnZz06u/NWEaWgH1qeAiBvwSsOi2I4eGgnpHNgUbhMXYSTBfats4qCKXFOC4l91Q==
