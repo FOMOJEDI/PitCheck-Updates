@@ -1,0 +1,9 @@
+PitCheck update 2
+t-display-c5
+1.17.0
+PitCheck-screen-1.17.0.bin
+1954624
+b23c89a3f21f602048f5d069801a1918179067f3f1a46b52c9ae1b7e3161c381
+lock 1 8a493a42d2a3b502bcb0c416325d0878
+The first version for PitCheck Pro's screen.
+sig MEYCIQCLt2nqy09m0t5/ha7uboN6lFFSj7XMP/P7wQoQcsljRwIhAO1WHkOrFp62MSCtvu3Oloua/IXgLV9E7Bl/B30deAqD
