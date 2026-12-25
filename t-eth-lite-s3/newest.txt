@@ -1,11 +1,11 @@
 PitCheck update 2
 t-eth-lite-s3
-1.17.0
-PitCheck-1.17.0.bin
+1.17.1
+PitCheck-1.17.1.bin
 2913248
-d3ff0f4f70ac0709f81779d036ef3eb1a4aadbefe821fe203f881d9b1b6e5ebf
-lock 1 e933ee0739266221bad20c531cfaf2bb
+35adf0ec9400fd9df2975de1ba1ecca48e3309b3d32094f715d27b7889113851
+lock 1 cf9f9336f5d443b2a8475a11c6588d22
 Works with PitCheck Pro's screen board and battery gauge.
 The Wi-Fi scan covers 2.4 and 5 GHz on a Pro.
 Nothing changes on a PitCheck Base.
-sig MEQCIH5drs+X0LLSx0dKrYwPmzo+cT3x9TF65x1Di6r0VOU9AiAj383c5M3jblwI++AhlLBLQXkT8a8yyQy6JaYlQkqVtg==
+sig MEQCIAprJ1g944U3im+KQPLjp8hkAO7tSENHX40reb51vt0uAiBDk+R2zxej+UDG6JJXMlVK2RzkvrNYPzQZe4g3TvYUNw==
