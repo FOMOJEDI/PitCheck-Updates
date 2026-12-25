@@ -1,11 +1,10 @@
 PitCheck update 2
 t-eth-lite-s3
-1.17.1
-PitCheck-1.17.1.bin
-2913248
-35adf0ec9400fd9df2975de1ba1ecca48e3309b3d32094f715d27b7889113851
-lock 1 cf9f9336f5d443b2a8475a11c6588d22
-Works with PitCheck Pro's screen board and battery gauge.
-The Wi-Fi scan covers 2.4 and 5 GHz on a Pro.
-Nothing changes on a PitCheck Base.
-sig MEQCIAprJ1g944U3im+KQPLjp8hkAO7tSENHX40reb51vt0uAiBDk+R2zxej+UDG6JJXMlVK2RzkvrNYPzQZe4g3TvYUNw==
+1.16.1
+PitCheck-1.16.1.bin
+2882016
+aeba6b6b1682eef9b3f5edf04d72b68f14ba1304073d15919af8b737368ca9d5
+lock 1 a73ba951b387926607545388e0b66b7b
+System info says whether the chip is locked: off, on trial, or on (Advanced).
+Nothing else has changed.
+sig MEQCIDWpjJT2HohezV5tyX0QG4poKPAnZz06u/NWEaWgH1qeAiBvwSsOi2I4eGgnpHNgUbhMXYSTBfats4qCKXFOC4l91Q==
