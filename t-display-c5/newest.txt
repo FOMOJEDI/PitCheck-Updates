@@ -1,9 +1,13 @@
 PitCheck update 2
 t-display-c5
-1.17.2
-PitCheck-screen-1.17.2.bin
-1954912
-c05d32e9196f019b59463bc1563ee1e9d7d930c01c1b12bce8a48bada40c7d90
-lock 1 dfd321d0ceec46125780b0aadbfc5892
-System shows the model.
-sig MEUCIQCJSdi/u5phO1nR0b4a0yqKzwsPaXckDCya1xT3u6B4+QIgTy/3XN+Fey7EBscm2rzNpahRn+X8d1Pv2EHk+DpWlus=
+1.18.0
+PitCheck-screen-1.18.0.bin
+1988672
+b461f6a83a3306eac7abde94075de950fcc2b5bbc1be3d765509999e6ebf3da3
+lock 1 1efd5a0bb298cae51a73f8fad0427bbe
+The screen is the charge light: plug it in at OFF to see it, tap to look again. Needs the new switch wires
+Choose what happens when you plug it in at ON: nothing, a short note, or the charge screen
+Charges and runs stay in the battery logbook when you slide the switch
+Warns about a weak charger, or power in but no charge
+Turning itself off now rests both boards properly
+sig MEUCIQCojsvvDWKkUvggnRe3Zv/eIm4renHCWhoPJ/vTmQMc7QIgA+XSPLijQIYjAbt1EZVlIQr26cLMCPKx7Wj+OX577XQ=

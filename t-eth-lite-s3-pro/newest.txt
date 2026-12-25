@@ -1,10 +1,13 @@
 PitCheck update 2
 t-eth-lite-s3-pro
-1.17.2
-PitCheck-Pro-1.17.2.bin
-2913696
-f1d3b37b30b566488f7e4e66549b630c85647fe71a7412528fc8592520b18573
-lock 1 765c7f1f22049cdf2a690ad49cbb5251
-The Pro now has updates of its own, apart from the Base's.
-System info says which model it is.
-sig MEYCIQCmUbInavzzmKqEkQxHcdm/oPiUboZNf8LFrggnBRoJhAIhALbGBC01m+md3oOvhMjoMDsJHsuBYoqB9AXIMurf/dCf
+1.18.0
+PitCheck-Pro-1.18.0.bin
+2916064
+b0b23caeefd8e8559ed9b45400fdbee8c7be49dddf99271c5a7ae5fff7ae85f5
+lock 1 680d8620b38910bdc85caeba4995c976
+The screen is the charge light: plug it in at OFF to see it, tap to look again. Needs the new switch wires
+Choose what happens when you plug it in at ON: nothing, a short note, or the charge screen
+Charges and runs stay in the battery logbook when you slide the switch
+Warns about a weak charger, or power in but no charge
+Turning itself off now rests both boards properly
+sig MEYCIQCEzLHKb2wOxUzKbUG83s+KNS67wSAISGoUnxjasqTUlAIhANYX056HdNRot67ToQ89h9IX13g9EWIvAxuOlIQnpLlW
