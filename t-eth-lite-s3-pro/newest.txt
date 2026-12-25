@@ -1,0 +1,10 @@
+PitCheck update 2
+t-eth-lite-s3-pro
+1.17.2
+PitCheck-Pro-1.17.2.bin
+2913696
+f1d3b37b30b566488f7e4e66549b630c85647fe71a7412528fc8592520b18573
+lock 1 765c7f1f22049cdf2a690ad49cbb5251
+The Pro now has updates of its own, apart from the Base's.
+System info says which model it is.
+sig MEYCIQCmUbInavzzmKqEkQxHcdm/oPiUboZNf8LFrggnBRoJhAIhALbGBC01m+md3oOvhMjoMDsJHsuBYoqB9AXIMurf/dCf

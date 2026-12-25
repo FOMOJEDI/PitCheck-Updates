@@ -1,9 +1,9 @@
 PitCheck update 2
 t-display-c5
-1.17.1
-PitCheck-screen-1.17.1.bin
-1954816
-1bafc38bbba8dd4e35735f11a2648664cde273113cfd8769cf48feb1c6394b2f
-lock 1 89edaba0e74b6118f388670e09d10682
-Host names show straight away in the Link flap test, Ping monitor and Switch port status.
-sig MEQCIEFrXnISBBmbUsbmFFij9P/6ySDI46wyUjsIlObGqfJlAiB0JNblRBN3iAt1P+3dqot1E8KtcJxWnhpki8B2wdAGsg==
+1.17.2
+PitCheck-screen-1.17.2.bin
+1954912
+c05d32e9196f019b59463bc1563ee1e9d7d930c01c1b12bce8a48bada40c7d90
+lock 1 dfd321d0ceec46125780b0aadbfc5892
+System shows the model.
+sig MEUCIQCJSdi/u5phO1nR0b4a0yqKzwsPaXckDCya1xT3u6B4+QIgTy/3XN+Fey7EBscm2rzNpahRn+X8d1Pv2EHk+DpWlus=
