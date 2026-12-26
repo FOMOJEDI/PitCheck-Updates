@@ -1,13 +1,11 @@
 PitCheck update 2
 t-eth-lite-s3-pro
-1.18.0
-PitCheck-Pro-1.18.0.bin
-2916064
-b0b23caeefd8e8559ed9b45400fdbee8c7be49dddf99271c5a7ae5fff7ae85f5
-lock 1 680d8620b38910bdc85caeba4995c976
-The screen is the charge light: plug it in at OFF to see it, tap to look again. Needs the new switch wires
-Choose what happens when you plug it in at ON: nothing, a short note, or the charge screen
-Charges and runs stay in the battery logbook when you slide the switch
-Warns about a weak charger, or power in but no charge
-Turning itself off now rests both boards properly
-sig MEYCIQCEzLHKb2wOxUzKbUG83s+KNS67wSAISGoUnxjasqTUlAIhANYX056HdNRot67ToQ89h9IX13g9EWIvAxuOlIQnpLlW
+1.19.0
+PitCheck-Pro-1.19.0.bin
+2916112
+ab729098415018c868d70aa99da8a019a69be4eab6aa44f80b053a7d045e6985
+lock 1 9784f0a4bf666571413ef6ea508b4f84
+The two front buttons work every screen: press to move, hold right to open, hold left to go back
+With no touch glass, the screen goes dark at OFF and a button wakes it
+Turning itself off when nothing's going on works again
+sig MEUCIDc4GCi3pEYaf4OjkHo26w/fCLLgQLERmD1Xbh6iIqE7AiEAgPJnDALADkRl/Ww/jKWwUY7HQtzpuDfbkaR5aWX+pvk=

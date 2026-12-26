@@ -1,13 +1,11 @@
 PitCheck update 2
 t-display-c5
-1.18.0
-PitCheck-screen-1.18.0.bin
-1988672
-b461f6a83a3306eac7abde94075de950fcc2b5bbc1be3d765509999e6ebf3da3
-lock 1 1efd5a0bb298cae51a73f8fad0427bbe
-The screen is the charge light: plug it in at OFF to see it, tap to look again. Needs the new switch wires
-Choose what happens when you plug it in at ON: nothing, a short note, or the charge screen
-Charges and runs stay in the battery logbook when you slide the switch
-Warns about a weak charger, or power in but no charge
-Turning itself off now rests both boards properly
-sig MEUCIQCojsvvDWKkUvggnRe3Zv/eIm4renHCWhoPJ/vTmQMc7QIgA+XSPLijQIYjAbt1EZVlIQr26cLMCPKx7Wj+OX577XQ=
+1.19.0
+PitCheck-screen-1.19.0.bin
+1994880
+3c8f9f0d5dd91e956ce1b1852bda45e55ffab1c944a5201b22f5994ad2884c6e
+lock 1 fa801e4326d52c241b04b4733d4f06f9
+The two front buttons work every screen: press to move, hold right to open, hold left to go back
+With no touch glass, the screen goes dark at OFF and a button wakes it
+Turning itself off when nothing's going on works again
+sig MEUCIDqqbffGtyF++9mcSUmSbkvG3r8qBCG4IyMNsR71FTunAiEAheEMcFpVp0r7AbXAeEAjF/BxCn21WTNMvGbNhXL2gHI=
